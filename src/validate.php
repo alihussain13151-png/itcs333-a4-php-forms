@@ -7,7 +7,7 @@ function validate_required(string $v): bool
 }
 
 function validate_email(string $v): bool
-{
+{ 
     $trimmed = trim($v);
     if ($trimmed === '') {
         return false;
